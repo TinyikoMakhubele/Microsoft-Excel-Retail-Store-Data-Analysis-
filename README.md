@@ -1,96 +1,172 @@
-# Microsoft-Excel-Retail-Store-Analysis 
-Project Overview
+# Retail Store Sales Analysis | Microsoft Excel
 
-This project analyses retail store transaction data using Microsoft Excel to identify spending patterns, transaction trends, customer purchasing behaviour, and sales performance.
+## Project Overview
 
-The project was completed as part of my ALX Data Analytics learning journey and demonstrates my practical application of data preparation, cleaning, descriptive analysis, PivotTables, and data visualisation.
+This project explores retail transaction data using **Microsoft Excel** to identify spending patterns, purchasing behaviour and sales performance across different product categories, payment methods and purchasing locations.
 
-1. Project Objectives
+Completed as part of my ALX Data Analytics learning journey, this project demonstrates practical skills in data preparation, data cleaning, descriptive analysis, PivotTables and data visualisation.
 
-The main objectives of this analysis were to:
+The analysis transforms raw retail transaction data into meaningful business insights through an Excel dashboard.
 
-- Prepare and clean the retail transaction dataset
-- Check data quality and data integrity
-- Perform descriptive analysis on the transaction data
-- Analyse total spending and transaction volumes
-- Identify trends across transaction dates
-- Compare online and in-store transactions
-- Analyse different payment methods
-- Compare spending across product categories
-- Create visualisations to communicate key findings
-- Build an interactive Excel dashboard
+## Project Objectives
 
-2. Data Preparation & Cleaning
+The main objectives were to:
 
-The dataset was prepared for analysis by reviewing and cleaning the available fields and ensuring that the data could be used correctly for calculations and PivotTables.
+- Prepare and clean retail transaction data.
+- Assess data quality and consistency.
+- Perform descriptive analysis on transaction records.
+- Analyse total customer spending and transaction patterns.
+- Identify monthly spending trends.
+- Compare online and in-store purchasing activity.
+- Evaluate spending across different payment methods.
+- Compare spending across product categories.
+- Create visualisations to communicate findings.
+- Develop an interactive Excel dashboard.
 
-The dataset contains the following fields:
--Transaction ID
--Customer ID
--Category
--Item
--Price Per Unit
--Quantity
--Total Spent
--Calculated Price Per Unit
--Payment Method
--Location
--Transaction Date
--Discount Applied
+## Dataset Overview
 
-Data types and values were checked to ensure that numerical and date fields could be used correctly during analysis.
+The dataset contains **12,575 retail transaction records** covering January 2022 to January 2025.
 
-3. Analysis Performed
+The main fields include:
 
-PivotTables were created to perform descriptive analysis, including:
+| Field | Description |
+|---|---|
+| Transaction ID | Unique transaction identifier |
+| Customer ID | Customer identifier |
+| Category | Product category |
+| Item | Product name |
+| Price Per Unit | Individual product price |
+| Quantity | Number of units purchased |
+| Total Spent | Recorded transaction spending |
+| Payment Method | Payment method used |
+| Location | Online or in-store purchasing channel |
+| Transaction Date | Date of transaction |
+| Discount Applied | Discount information |
 
--Transaction Trends
+## Data Preparation and Cleaning
 
-Monthly transaction spending was analysed from January 2022 to January 2025.
+Data preparation was performed in Microsoft Excel before conducting the analysis.
 
-The analysis showed total spending of: 1,552,071
+The workflow involved reviewing the dataset, preparing a separate cleaned dataset, checking data consistency and ensuring the fields were suitable for calculations and PivotTable analysis.
 
--Location Analysis
+The original dataset was retained separately from the cleaned version.
 
-Transactions were compared between: In-store and Online
+For more information, see [Data Cleaning Documentation](documentation/data_cleaning.md).
 
--Payment Method Analysis
+## Analysis Performed
 
-Spending and transaction volumes were analysed across: Cash, Credit Card and Digital Wallet
+PivotTables and Excel calculations were used to investigate four main areas.
 
--Category Analysis
+### 1. Monthly Spending Trends
 
-The analysis also compared transaction volume and spending across eight product categories:Beverages, Butchers, Computers and electric accessories, Electric household essentials, Food, Furniture, Milk Products, Patisserie. 
+Analysed monthly spending patterns from January 2022 to January 2025.
 
-4. Data Visualisation
+**Total recorded spending: 1,552,071**
 
-Several Excel charts were created to communicate the results of the analysis.
+### 2. Purchasing Location Analysis
 
-The dashboard includes:
+Compared spending across the two purchasing channels:
 
-- A line chart showing spending trends over time
-- A column chart comparing sales across locations
-- A pie chart showing the distribution of spending by payment method
-- A column chart comparing spending across product categories
+- Online: 791,401
+- In-store: 760,670
 
- Tools Used: 
+Online purchasing recorded slightly higher total spending.
+
+### 3. Payment Method Analysis
+
+Compared spending across three payment methods:
+
+- Cash: 537,710
+- Digital Wallet: 507,279
+- Credit Card: 507,082
+
+Cash recorded the highest total spending, while digital wallet and credit card spending were relatively similar.
+
+### 4. Product Category Analysis
+
+Compared spending across eight product categories.
+
+Butchers recorded the highest spending at 208,118, while Milk Products recorded the lowest at 180,112.
+
+## Dashboard and Data Visualisations
+
+The Excel dashboard contains four visualisations designed to communicate the findings clearly.
+
+### Monthly Spending Trends
+
+![Monthly Spending Trends](images/monthly_total_spendings.png)
+
+### Spending by Purchasing Location
+
+![Spending by Location](images/total_spending_by_location.png)
+
+### Payment Method Distribution
+
+![Payment Methods](images/Payment_methods.png)
+
+### Spending by Product Category
+
+![Spending by Category](images/total_spending_by_category.png)
+
+## Key Business Insights
+
+- Online purchasing generated slightly more recorded spending than in-store purchasing.
+- Cash was the leading payment method by total spending.
+- Butchers recorded the highest spending among the eight product categories.
+- 2024 recorded the highest annual spending among the three complete calendar years analysed.
+- Spending was distributed relatively evenly across the eight product categories.
+
+These findings can help businesses understand purchasing patterns, monitor category performance and evaluate customer payment preferences.
+
+For a detailed discussion, see [Business Insights Documentation](documentation/business_insights.md).
+
+## Tools and Technologies
 
 - Microsoft Excel
-- Google Spreadsheets 
+- Excel Tables
 - PivotTables
 - Excel Charts
-- Data Cleaning
-- Descriptive Analysis
+- Data Cleaning and Preparation
+- Descriptive Data Analysis
 - Data Visualisation
-- AI-assisted spreadsheet workflow
+- Git and GitHub
 
-5. Learning Outcomes
+## Learning Outcomes
 
-- Preparing for Data Analysis
-- AI in Spreadsheet Workflows
-- Data Cleaning and Data Integrity
-- Descriptive Analysis
-- Data Visualisation
+Through this project, I strengthened my practical understanding of:
 
-This project helped me move from simply learning individual concepts to applying them together in an data analysis workflow.
+- Data preparation and quality assessment.
+- Cleaning and structuring datasets.
+- Descriptive data analysis.
+- PivotTable analysis.
+- Identifying business trends and patterns.
+- Communicating insights through visualisations.
+- Building Excel dashboards.
+
+## Project Structure
+
+```text
+Microsoft-Excel-Retail-Store-Analysis/
+│
+├── documentation/
+│   ├── business_insights.md
+│   └── data_cleaning.md
+│
+├── excel/
+│   └── Retail_Store_Sales_Analysis.xlsx
+│
+├── images/
+│   ├── monthly_total_spendings.png
+│   ├── total_spending_by_location.png
+│   ├── Payment_Methods.png
+│   └── total_spending_by_category.png
+│
+└── README.md
+```
+
+## Conclusion
+
+This project demonstrates how Microsoft Excel can be used to prepare, analyse and visualise retail transaction data.
+
+By combining data preparation, descriptive analysis, PivotTables and dashboard development, I translated transaction records into business insights that can support informed decision-making.
 

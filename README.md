@@ -92,6 +92,5 @@ The dashboard includes:
 - Descriptive Analysis
 - Data Visualisation
 
-This project helped me move from simply learning individual concepts to applying them together in an end-to-end data analysis workflow.
+This project helped me move from simply learning individual concepts to applying them together in an data analysis workflow.
 
-Future versions of this project may include additional analysis using SQL, Python, or Power BI to explore the dataset further and create more advanced interactive dashboards.

@@ -93,8 +93,7 @@ Butchers recorded the highest spending at 208,118, while Milk Products recorded 
 The Excel dashboard contains four visualisations designed to communicate the findings clearly.
 
 ### Monthly Spending Trends
-
-![Monthly Spending Trends](images/monthly_total_spendings.png)
+![Monthly Spending Trends](images/monthly_total_spending.png)
 
 ### Spending by Purchasing Location
 
